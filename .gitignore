@@ -1,0 +1,4 @@
+# Build intermediates
+obj/
+
+# Keep the compiled release files in version control
